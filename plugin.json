@@ -1,0 +1,8 @@
+{
+  "name": "autogpt-moltspay-plugin",
+  "version": "0.1.0",
+  "description": "MoltsPay plugin for AutoGPT - Pay for AI services with crypto",
+  "author": "Zen7",
+  "github_repo_url": "https://github.com/Yaqing2023/autogpt-moltspay-plugin",
+  "entry_point": "moltspay_plugin:MoltsPayPlugin"
+}
